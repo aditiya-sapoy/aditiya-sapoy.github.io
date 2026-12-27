@@ -29,6 +29,7 @@ main {
   display: flex;
   gap: 1.25rem;
   align-items: flex-start;
+  justify-content: space-between;
   border: 1px solid var(--line);
   padding: 1.25rem;
   margin-bottom: 2.5rem;
