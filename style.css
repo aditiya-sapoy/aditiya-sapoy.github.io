@@ -30,6 +30,8 @@
   --hair: #cfcfcf;
   --dotted: #b5b5b5;
   --underline: #8a8a8a;
+  --desk-text: #c8c8c2;
+  --desk-stroke: #bdbdb6;
   --icon-filter: none;
 }
 
@@ -43,6 +45,8 @@
   --hair: #3a3a38;
   --dotted: #4a4a47;
   --underline: #7d7d77;
+  --desk-text: #2a2a27;
+  --desk-stroke: #3a3a36;
   --icon-filter: invert(1);
 }
 
@@ -57,6 +61,8 @@
     --hair: #3a3a38;
     --dotted: #4a4a47;
     --underline: #7d7d77;
+    --desk-text: #2a2a27;
+    --desk-stroke: #3a3a36;
     --icon-filter: invert(1);
   }
 }
@@ -80,6 +86,49 @@ body {
 
 ::selection { background: var(--ink); color: var(--paper); }
 
+/* Teks berjalan di latar belakang meja (di belakang lembar). */
+.bg-marquee {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.5vh 0;
+  pointer-events: none;
+  user-select: none;
+  font-family: "Archivo", -apple-system, "Segoe UI", sans-serif;
+  font-weight: 700;
+  line-height: 0.95;
+  text-transform: uppercase;
+  letter-spacing: 0.035em;
+  color: var(--desk-text);
+  transition: color 0.2s ease;
+}
+.bg-marquee-row {
+  display: flex;
+  width: max-content;
+  flex: 0 0 auto;
+  white-space: nowrap;
+  will-change: transform;
+  animation: bg-marquee-scroll 68s linear infinite;
+}
+.bg-marquee-row span { padding-right: 0.55em; }
+.bg-marquee-row:nth-child(1) { font-size: max(3.4rem, min(9vw, 17.5vh)); animation-duration: 64s; }
+.bg-marquee-row:nth-child(2) { font-size: max(2.3rem, min(6.4vw, 12.4vh)); animation-duration: 82s; animation-direction: reverse; }
+.bg-marquee-row:nth-child(3) { font-size: max(3.8rem, min(10.5vw, 20.4vh)); animation-duration: 72s; }
+.bg-marquee-row:nth-child(4) { font-size: max(2.6rem, min(7vw, 13.6vh)); animation-duration: 88s; animation-direction: reverse; }
+.bg-marquee-row:nth-child(5) { font-size: max(3.1rem, min(8.4vw, 16.3vh)); animation-duration: 76s; }
+.bg-marquee-outline {
+  color: transparent;
+  -webkit-text-stroke: 1px var(--desk-stroke);
+}
+@keyframes bg-marquee-scroll {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-50%, 0, 0); }
+}
+
 .sheet {
   max-width: 900px;
   margin: 0 auto;
@@ -89,16 +138,27 @@ body {
   scroll-margin-top: 1.25rem;
   transition: background-color 0.2s ease, border-color 0.2s ease;
 }
-.sheet + .sheet { margin-top: 2.25rem; }
+.sheet + .sheet { margin-top: 3rem; }
+
+/* Sisakan bibir meja di kiri-kanan lembar yang mengalir mengikuti lebar
+   layar (mulai ±6vw per sisi, maksimal 3,75rem). Saat di-zoom in lembar ikut
+   menyempit sehingga teks berjalan di latar tetap terlihat; pada mode
+   multi-kolom (≥1884 px) lebar lembar kembali dikunci 900 px. */
+@media screen {
+  .sheet { width: min(900px, calc(100vw - clamp(1.5rem, 12vw, 7.5rem))); }
+}
 
 /* Satu tombol tema global di atas dokumen. */
 .doc-bar {
-  max-width: 900px;
+  position: relative;
+  z-index: 2;
+  max-width: min(900px, calc(100vw - clamp(1.5rem, 12vw, 7.5rem)));
   margin: 0 auto 0.75rem;
   display: flex;
   justify-content: flex-end;
 }
 .doc-bar .theme-toggle { margin: 0; background: var(--paper); }
+.doc { position: relative; z-index: 1; }
 
 /* Mode multi-halaman ala Word: saat layar lebar atau di-zoom out,
    lembar-lembar tetap selebar 900 px lalu berjajar ke samping
@@ -107,6 +167,7 @@ body {
    di dasar tiap lembar sehingga tepi bawahnya presisi. Di-zoom in /
    layar sempit kembali menumpuk satu kolom ke bawah dengan tinggi alami. */
 @media screen and (min-width: 1884px) {
+  body { padding-block: 3.25rem; }
   .doc-bar { max-width: none; }
   .doc {
     display: grid;
@@ -114,7 +175,7 @@ body {
     grid-auto-rows: 1fr;
     justify-content: center;
     align-items: stretch;
-    gap: 2.25rem 2rem;
+    gap: 3rem 2rem;
   }
   .sheet {
     display: flex;
@@ -752,7 +813,7 @@ a[target="_blank"]::after {
   .tools { grid-template-columns: 1fr; }
 }
 
-@media (max-width: 760px) {
+@media (max-width: 820px) {
   .meta { grid-template-columns: 1fr; }
 }
 
@@ -799,6 +860,7 @@ a[target="_blank"]::after {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; animation: none !important; }
+  .bg-marquee-row { transform: none !important; }
 }
 
 /* --- cetak ------------------------------------------------- */
@@ -820,6 +882,7 @@ a[target="_blank"]::after {
     --icon-filter: none;
   }
   body { padding: 0; background: #ffffff; color: #111111; }
+  .bg-marquee { display: none !important; }
   .doc-bar { display: none; }
   .sheet { max-width: none; padding: 0; border: 0; background: #ffffff; }
   .sheet + .sheet { margin-top: 0; break-before: page; }
