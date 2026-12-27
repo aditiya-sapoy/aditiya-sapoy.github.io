@@ -1036,7 +1036,7 @@ a[target="_blank"]::after {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; animation: none !important; }
-  .bg-marquee-row { transform: none !important; }
+  .bg-marquee { display: none !important; }
 }
 
 /* --- cetak ------------------------------------------------- */
