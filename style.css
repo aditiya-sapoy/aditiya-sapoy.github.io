@@ -1,0 +1,111 @@
+:root { --ink: #fff; --paper: #000; --gray: #8a8a8a; --line: #2a2a2a; }
+* { box-sizing: border-box; }
+html { background: var(--paper); filter: grayscale(100%); }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font: 15px/1.65 ui-monospace, SFMono-Regular, Menlo, Monaco, monospace;
+  -webkit-font-smoothing: antialiased;
+}
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 3.5rem 1.5rem 6rem;
+}
+.doc {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gray);
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: 0.6rem;
+  margin-bottom: 2rem;
+}
+.card {
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+  border: 1px solid var(--line);
+  padding: 1.25rem;
+  margin-bottom: 2.5rem;
+}
+.pfp {
+  width: 96px;
+  height: 96px;
+  flex: 0 0 auto;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.15);
+  border: 1px solid var(--ink);
+  border-radius: 0;
+  display: block;
+}
+h1 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin: 0 0 0.5rem;
+  line-height: 1.35;
+}
+dl {
+  margin: 0;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.15rem 0.75rem;
+  font-size: 0.78rem;
+}
+dt { color: var(--gray); }
+dd { margin: 0; }
+section { margin-bottom: 2.25rem; }
+section h2 {
+  font-size: 0.72rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--gray);
+  margin: 0 0 0.75rem;
+}
+p { margin: 0 0 0.75rem; }
+a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+a:hover { background: var(--ink); color: var(--paper); }
+ul { padding-left: 1.2rem; margin: 0 0 1rem; }
+li { margin-bottom: 0.3rem; }
+.agents {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+.agents li {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  width: 6.5rem;
+}
+.agents img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  filter: grayscale(100%) contrast(1.1);
+  border: 1px solid var(--line);
+  border-radius: 0;
+  padding: 4px;
+  background: var(--paper);
+}
+.agents span { font-size: 0.72rem; color: var(--gray); text-align: center; }
+footer {
+  border-top: 1px solid var(--ink);
+  padding-top: 0.6rem;
+  font-size: 0.72rem;
+  color: var(--gray);
+  letter-spacing: 0.04em;
+}
+@media (max-width: 480px) {
+  .card { flex-direction: column; }
+}
