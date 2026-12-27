@@ -1,5 +1,7 @@
-// External links open in a new tab, safely.
+// Tautan eksternal dibuka di tab baru, dengan aman.
 document.querySelectorAll('a[href^="http"]').forEach(a => {
-  a.target = '_blank';
-  a.rel = 'noopener';
+  if (a.origin !== location.origin) {
+    a.target = '_blank';
+    a.rel = 'noopener';
+  }
 });
