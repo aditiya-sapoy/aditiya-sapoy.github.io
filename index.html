@@ -4,10 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muhammad Ridho Aditiya Saputra — Aditiya Sapoy</title>
-<meta name="description" content="Profil Muhammad Ridho Aditiya Saputra (Aditiya Sapoy), agentic engineer di Cikupa, Kab. Tangerang, Banten. Membangun agen otonom, orkestrasi multi-model, dan riset keamanan sistem.">
+<meta name="description" content="Dokumen profil Muhammad Ridho Aditiya Saputra (Aditiya Sapoy), agentic engineer di Cikupa, Kab. Tangerang, Banten. Empat lembar: identitas, repositori &amp; proyek, tools, dan pendidikan.">
 <meta name="author" content="Muhammad Ridho Aditiya Saputra">
-<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://aditiya-sapoy.github.io/">
+
+<script>
+  // Terapkan tema tersimpan sebelum halaman dilukis agar tidak berkedip.
+  (function () {
+    var root = document.documentElement;
+    root.classList.add('js');
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved === 'light' || saved === 'dark') root.dataset.theme = saved;
+    } catch (e) {}
+  })();
+</script>
 
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon.ico" sizes="32x32">
@@ -50,109 +64,472 @@
     "addressCountry": "ID"
   },
   "sameAs": [
-    "https://github.com/aditiya-sapoy"
+    "https://github.com/aditiya-sapoy",
+    "https://www.threads.com/@ridho_opserkl",
+    "https://www.instagram.com/ridho_opserkl/"
   ]
 }
 </script>
 </head>
 <body>
-<main class="sheet">
 
-  <header class="masthead">
-    <p>Aditiya Sapoy — Dokumen Profil</p>
-    <p>Lembar 1 / 1</p>
-  </header>
+<div class="doc-bar">
+  <button type="button" class="theme-toggle" aria-label="Ganti ke mode gelap">
+    <span class="theme-dot" aria-hidden="true"></span>
+    <span class="theme-label">Gelap</span>
+  </button>
+</div>
 
-  <figure class="cover">
-    <img src="assets/banner-1344.jpg"
-         srcset="assets/banner-672.jpg 672w, assets/banner-1344.jpg 1344w"
-         sizes="(max-width: 720px) calc(100vw - 3rem), 672px"
-         width="1344" height="357"
-         alt="Ilustrasi sampul hitam putih: karakter anime berambut terang di depan meja kerja"
-         fetchpriority="high" decoding="async">
-    <figcaption>Gbr. 1 — Flag change mark</figcaption>
-  </figure>
+<main class="doc">
 
-  <header class="intro">
-    <img class="portrait" src="assets/avatar.jpg" width="128" height="128"
-         alt="Foto profil Muhammad Ridho Aditiya Saputra" decoding="async">
-    <div>
-      <h1>Muhammad Ridho Aditiya Saputra</h1>
+  <!-- ==================== LEMBAR 1 — PROFIL ==================== -->
+  <article class="sheet" id="lembar-1" aria-labelledby="judul-lembar-1">
+
+    <header class="masthead">
+      <p>Aditiya Sapoy — Dokumen Profil</p>
+      <div class="masthead-side">
+        <p class="folio">Lembar 1 / 4</p>
+      </div>
+    </header>
+
+    <figure class="cover">
+      <img src="assets/banner-1344.jpg"
+           srcset="assets/banner-672.jpg 672w, assets/banner-1344.jpg 1344w"
+           sizes="(max-width: 720px) calc(100vw - 3rem), 672px"
+           width="1344" height="357"
+           alt="Ilustrasi sampul hitam putih: karakter anime berambut terang di depan meja kerja"
+           fetchpriority="high" decoding="async">
+      <figcaption>Gbr. 1 — Flag change mark</figcaption>
+    </figure>
+
+    <header class="intro">
+      <h1 id="judul-lembar-1">Muhammad Ridho Aditiya Saputra</h1>
       <p class="role">Agentic engineer. Membangun agen otonom, orkestrasi multi-model, dan riset keamanan sistem.</p>
+
+      <dl class="meta">
+        <div>
+          <dt>Lokasi</dt>
+          <dd>Cikupa, Kab. Tangerang, Banten</dd>
+        </div>
+        <div>
+          <dt>GitHub</dt>
+          <dd><a href="https://github.com/aditiya-sapoy/aditiya-sapoy">@aditiya-sapoy</a></dd>
+        </div>
+        <div>
+          <dt>Threads</dt>
+          <dd><a href="https://www.threads.com/@ridho_opserkl">@ridho_opserkl</a></dd>
+        </div>
+        <div>
+          <dt>Instagram</dt>
+          <dd><a href="https://www.instagram.com/ridho_opserkl/">@ridho_opserkl</a></dd>
+        </div>
+        <div>
+          <dt>Akun alternatif</dt>
+          <dd>@aditiya-saputra</dd>
+        </div>
+      </dl>
+    </header>
+
+    <div class="sections">
+      <section>
+        <h3>Daftar Isi</h3>
+        <ol class="toc">
+          <li>
+            <a href="#lembar-2">
+              <span class="toc-num">Lembar 2</span>
+              <span class="toc-body">
+                <span class="toc-name">Repositori &amp; Proyek</span>
+                <span class="toc-desc">Tiga repositori GitHub — termasuk Mirai Bot — dan proyek yang sedang dibangun.</span>
+              </span>
+              <span class="toc-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a href="#lembar-3">
+              <span class="toc-num">Lembar 3</span>
+              <span class="toc-body">
+                <span class="toc-name">Tools &amp; Perangkat</span>
+                <span class="toc-desc">Deskripsi 25 tools: AI Models, AI Coding Tools, AI Agents, bahasa pemrograman, dan OS.</span>
+              </span>
+              <span class="toc-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a href="#lembar-4">
+              <span class="toc-num">Lembar 4</span>
+              <span class="toc-body">
+                <span class="toc-name">Pendidikan</span>
+                <span class="toc-desc">Linimasa pendidikan — MIN 1 Tangerang hingga Paket C — dan data kedua satuan pendidikan.</span>
+              </span>
+              <span class="toc-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section>
+        <h3>Live Community</h3>
+        <ul class="live">
+          <li class="live-item" data-discord-widget="1388310480803598458">
+            <div class="live-head">
+              <p class="live-title">
+                <span class="live-logo-wrap">
+                  <img class="live-logo" src="assets/server-helix.png" width="64" height="64" alt="" loading="lazy" decoding="async">
+                  <span class="live-dot" aria-hidden="true"></span>
+                </span>
+                <span class="live-name">H.E.L.I.X</span>
+                <span class="live-sub">Holistic Health Community</span>
+              </p>
+              <p class="live-stat" aria-live="polite">
+                <span class="live-num" data-live-count>—</span>
+                <span class="live-unit">online</span>
+                <span class="live-note" data-live-note></span>
+              </p>
+            </div>
+            <div class="live-foot">
+              <div class="live-strip" data-live-strip hidden></div>
+              <p class="live-cta"><a href="https://discord.com/invite/WSGKRcxb">Gabung Discord</a><span class="sep" aria-hidden="true"> · </span><a href="https://helixdc.web.id/">Situs komunitas</a></p>
+            </div>
+          </li>
+          <li class="live-item" data-discord-widget="1260854220236783626">
+            <div class="live-head">
+              <p class="live-title">
+                <span class="live-logo-wrap">
+                  <img class="live-logo" src="assets/server-fantasi-land.png" width="64" height="64" alt="" loading="lazy" decoding="async">
+                  <span class="live-dot" aria-hidden="true"></span>
+                </span>
+                <span class="live-name">Fantasi land</span>
+                <span class="live-sub">Komunitas · Gaming · Anime</span>
+              </p>
+              <p class="live-stat" aria-live="polite">
+                <span class="live-num" data-live-count>—</span>
+                <span class="live-unit">online</span>
+                <span class="live-note" data-live-note></span>
+              </p>
+            </div>
+            <div class="live-foot">
+              <div class="live-strip" data-live-strip hidden></div>
+              <p class="live-cta"><a href="https://discord.com/invite/uZx8rcHt">Gabung Discord</a></p>
+            </div>
+          </li>
+        </ul>
+        <p class="live-source">Angka dan avatar diambil langsung di peramban dari widget JSON Discord (<span class="mono">widget.json</span>) tanpa bot, lalu diperbarui berkala. Daftar anggota dari widget bisa terbatas dan tidak selalu mewakili seluruh anggota yang online; sorot avatar untuk melihat nama dan aktivitasnya.</p>
+      </section>
     </div>
 
-    <dl class="meta">
-      <div>
-        <dt>Lokasi</dt>
-        <dd>Cikupa, Kab. Tangerang, Banten</dd>
+    <footer class="colophon">
+      <p>© 2026 Muhammad Ridho Aditiya Saputra</p>
+      <p><a href="https://github.com/aditiya-sapoy/aditiya-sapoy.github.io">Sumber halaman</a></p>
+    </footer>
+
+  </article>
+
+  <!-- ==================== LEMBAR 2 — REPOSITORI & PROYEK ==================== -->
+  <article class="sheet" id="lembar-2" aria-labelledby="judul-lembar-2">
+
+    <header class="masthead">
+      <p>Aditiya Sapoy — Repositori &amp; Proyek</p>
+      <div class="masthead-side">
+        <p class="folio">Lembar 2 / 4</p>
       </div>
-      <div>
-        <dt>GitHub</dt>
-        <dd><a href="https://github.com/aditiya-sapoy/aditiya-sapoy">@aditiya-sapoy</a></dd>
+    </header>
+
+    <header class="chapter">
+      <p class="chapter-kicker">Lembar 2 · Daftar</p>
+      <h2 class="chapter-title" id="judul-lembar-2">Repositori &amp; Proyek</h2>
+      <p class="chapter-lede">Repositori publik di GitHub dan proyek yang sedang dikerjakan.</p>
+    </header>
+
+    <div class="sections">
+
+      <section>
+        <h3>Repositori GitHub</h3>
+        <ul class="entries">
+          <li>
+            <div class="entry-head">
+              <a class="entry-title mono" href="https://github.com/aditiya-sapoy/aditiya-sapoy.github.io">aditiya-sapoy/aditiya-sapoy.github.io</a>
+              <span class="entry-meta">Halaman ini · GitHub Pages</span>
+            </div>
+            <p class="entry-desc">Situs dokumen profil ini: identitas, repositori &amp; proyek, tools, dan pendidikan dalam gaya dokumen hitam putih — dengan mode terang/gelap dan ikon brand yang seluruhnya tersimpan lokal.</p>
+          </li>
+          <li>
+            <div class="entry-head">
+              <a class="entry-title mono" href="https://github.com/aditiya-sapoy/aditiya-sapoy">aditiya-sapoy/aditiya-sapoy</a>
+              <span class="entry-meta">Repo profil · README</span>
+            </div>
+            <p class="entry-desc">Repositori profil GitHub: README utama, banner, dan ikon pendukung (flag change mark).</p>
+          </li>
+          <li>
+            <div class="entry-head">
+              <a class="entry-title mono" href="https://github.com/helix-dcid/mirai-bot">helix-dcid/mirai-bot</a>
+              <span class="entry-meta">Python · MIT · v4.4.0</span>
+            </div>
+            <p class="entry-desc">Mirai Helix — asisten AI resmi komunitas H.E.L.I.X di Discord. Bot kesehatan dan pendamping emosional dengan multi-provider AI (Gemini, Groq, DeepSeek via NVIDIA NIM), function calling (BMKG, web search, jurnal CrossRef, transkrip YouTube), memori Micro-RAG, analisis batch, dan sistem plugin yang bisa di-hot-reload.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Sedang Dibangun</h3>
+        <ul class="entries">
+          <li>
+            <div class="entry-head">
+              <a class="entry-title" href="https://raudhatul-ulum.pages.dev/">Situs Ponpes Raudhatul Ulum</a>
+              <span class="entry-meta">Cipeundeuy, Jambe · migrasi ke ponpes.id</span>
+            </div>
+            <p class="entry-desc">Situs pondok pesantren di Cipeundeuy, Jambe, Kab. Tangerang; sedang dimigrasikan ke domain akhir <span class="mono">ponpes.id</span>.</p>
+          </li>
+          <li>
+            <div class="entry-head">
+              <a class="entry-title" href="https://www.threads.com/share/IFAVO0kEb">Agentic &amp; RE Pipelines</a>
+              <span class="entry-meta">RE Exambrowser with VM</span>
+            </div>
+            <p class="entry-desc">Sistem agen otonom dan riset keamanan sistem; cuplikan eksperimen <em>RE Exambrowser with VM</em> dibagikan lewat Threads.</p>
+          </li>
+          <li>
+            <div class="entry-head">
+              <a class="entry-title" href="https://helixdc.web.id/">H.E.L.I.X — Holistic Health Community</a>
+              <span class="entry-meta">Komunitas · Discord</span>
+            </div>
+            <p class="entry-desc">Komunitas kesehatan digital yang inklusif dan gratis di Discord — ruang diskusi dan dukungan untuk kesehatan fisik, mental, dan kognitif.</p>
+          </li>
+        </ul>
+      </section>
+
+    </div>
+
+    <footer class="colophon">
+      <p>© 2026 Muhammad Ridho Aditiya Saputra</p>
+      <p><a href="#lembar-1">← Lembar 1</a> · <a href="#lembar-3">Lembar 3 →</a></p>
+    </footer>
+
+  </article>
+
+  <!-- ==================== LEMBAR 3 — TOOLS & PERANGKAT ==================== -->
+  <article class="sheet" id="lembar-3" aria-labelledby="judul-lembar-3">
+
+    <header class="masthead">
+      <p>Aditiya Sapoy — Tools &amp; Perangkat</p>
+      <div class="masthead-side">
+        <p class="folio">Lembar 3 / 4</p>
       </div>
-      <div>
-        <dt>Akun alternatif</dt>
-        <dd>@aditiya-saputra</dd>
+    </header>
+
+    <header class="chapter">
+      <p class="chapter-kicker">Lembar 3 · Deskriptif</p>
+      <h2 class="chapter-title" id="judul-lembar-3">Tools &amp; Perangkat</h2>
+      <p class="chapter-lede">Perangkat yang dipakai sehari-hari — model AI, alat ngoding, agen, bahasa pemrograman, dan sistem operasi.</p>
+    </header>
+
+    <div class="sections">
+
+      <section>
+        <h3>AI Models</h3>
+        <ul class="tools">
+          <li><img src="assets/icons/deepseek.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">DeepSeek</span><span class="tool-desc">Model reasoning dan koding open-weight; sering dipakai untuk tugas analisis berat.</span></div></li>
+          <li><img src="assets/icons/qwen.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Qwen</span><span class="tool-desc">Keluarga model open-weight dari Alibaba, kuat untuk koding dan multibahasa.</span></div></li>
+          <li><img src="assets/icons/glm.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">GLM</span><span class="tool-desc">Model dwibahasa dari Zhipu AI (Z.ai) untuk percakapan, koding, dan agen.</span></div></li>
+          <li><img src="assets/icons/kimi.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Kimi</span><span class="tool-desc">Model dari Moonshot AI dengan jendela konteks panjang untuk dokumen besar.</span></div></li>
+          <li><img src="assets/icons/minimax.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">MiniMax</span><span class="tool-desc">Keluarga model multimodal dan agen dari MiniMax.</span></div></li>
+          <li><img src="assets/icons/doubao.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Doubao</span><span class="tool-desc">Model AI dari ByteDance, tersedia lewat Volcano Engine.</span></div></li>
+          <li><img src="assets/icons/hunyuan.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Hunyuan</span><span class="tool-desc">Keluarga model besar dari Tencent.</span></div></li>
+          <li><img src="assets/icons/stepfun.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">StepFun</span><span class="tool-desc">Model dan API dari StepFun untuk percakapan, koding, dan agen.</span></div></li>
+          <li><img src="assets/icons/longcat.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">LongCat</span><span class="tool-desc">Model AI open-source dari Meituan.</span></div></li>
+          <li><img src="assets/icons/claude.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Claude</span><span class="tool-desc">Model dari Anthropic yang fokus pada koding, penalaran, dan alur kerja agen.</span></div></li>
+          <li><img src="assets/icons/gemini.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Gemini</span><span class="tool-desc">Model multimodal dari Google DeepMind.</span></div></li>
+          <li><img src="assets/icons/gpt.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">GPT</span><span class="tool-desc">Keluarga model dari OpenAI untuk teks, koding, dan multimodal.</span></div></li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>AI Coding Tools</h3>
+        <ul class="tools">
+          <li><img src="assets/icons/vscode.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">VS Code</span><span class="tool-desc">Editor kode sumber dari Microsoft; ringan, kaya ekstensi, dan jadi lingkungan kerja utama.</span></div></li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>AI Agents</h3>
+        <ul class="tools">
+          <li><img src="assets/icons/hermes.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Hermes Agent</span><span class="tool-desc">Agen AI open-source dari Nous Research dengan loop belajar mandiri: menyimpan memori, membuat skill dari pengalaman, dan terus membaik saat dipakai.</span></div></li>
+          <li><img src="assets/icons/codex.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Codex</span><span class="tool-desc">Agen koding dari OpenAI yang membantu menulis, meninjau, dan menjalankan perubahan kode.</span></div></li>
+          <li><img src="assets/icons/opencode.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">OpenCode</span><span class="tool-desc">Agen koding open-source berbasis terminal dengan antarmuka TUI.</span></div></li>
+          <li><img src="assets/icons/9router.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">9router</span><span class="tool-desc">Router AI gratis dengan auto-fallback ke model gratis/murah; menghubungkan alat koding ke banyak penyedia lewat satu endpoint.</span></div></li>
+          <li><img src="assets/icons/antigravity.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Antigravity</span><span class="tool-desc">IDE agentic dari Google untuk membangun aplikasi bersama agen AI.</span></div></li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Programming Languages</h3>
+        <ul class="tools">
+          <li><img src="assets/icons/python.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Python</span><span class="tool-desc">Bahasa serbaguna untuk otomasi, backend, dan pipeline AI.</span></div></li>
+          <li><img src="assets/icons/html.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">HTML</span><span class="tool-desc">Bahasa markup standar untuk struktur halaman web.</span></div></li>
+          <li><img src="assets/icons/css.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">CSS</span><span class="tool-desc">Bahasa gaya untuk tata letak, tema, dan tampilan web.</span></div></li>
+          <li><img src="assets/icons/javascript.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">JavaScript</span><span class="tool-desc">Bahasa skrip untuk interaksi dan logika web, di klien maupun server.</span></div></li>
+          <li><img src="assets/icons/nodejs.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Node.js</span><span class="tool-desc">Runtime JavaScript di luar browser untuk backend dan perkakas CLI.</span></div></li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>OS</h3>
+        <ul class="tools">
+          <li><img src="assets/icons/windows.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Windows</span><span class="tool-desc">Sistem operasi utama untuk kerja harian dan pengembangan.</span></div></li>
+          <li><img src="assets/icons/linux.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Linux (Debian)</span><span class="tool-desc">Distribusi Linux yang stabil untuk server, VM, dan lingkungan pengujian.</span></div></li>
+        </ul>
+      </section>
+
+    </div>
+
+    <footer class="colophon">
+      <p>© 2026 Muhammad Ridho Aditiya Saputra</p>
+      <p><a href="#lembar-2">← Lembar 2</a> · <a href="#lembar-4">Lembar 4 →</a></p>
+    </footer>
+
+  </article>
+
+  <!-- ==================== LEMBAR 4 — PENDIDIKAN ==================== -->
+  <article class="sheet" id="lembar-4" aria-labelledby="judul-lembar-4">
+
+    <header class="masthead">
+      <p>Aditiya Sapoy — Riwayat Pendidikan</p>
+      <div class="masthead-side">
+        <p class="folio">Lembar 4 / 4</p>
       </div>
-    </dl>
-  </header>
+    </header>
 
-  <div class="sections">
+    <header class="chapter">
+      <p class="chapter-kicker">Lembar 4 · Linimasa</p>
+      <h2 class="chapter-title" id="judul-lembar-4">Pendidikan</h2>
+      <p class="chapter-lede">Jejak pendidikan dari MIN 1 Tangerang hingga PKBM Umar Bin Abdul Aziz (Paket B dan C), beserta data satuan pendidikannya.</p>
+    </header>
 
-    <section>
-      <h2>Pendidikan</h2>
-      <ul class="rows">
-        <li>PKBM Umar Bin Abdul Aziz<span>Cikupa, Kab. Tangerang, Banten</span></li>
-      </ul>
-    </section>
+    <div class="sections">
 
-    <section>
-      <h2>Sedang Dibangun</h2>
-      <ul class="rows">
-        <li><a href="https://raudhatul-ulum.pages.dev/">Situs Ponpes Raudhatul Ulum</a><span>migrasi ke ponpes.id</span></li>
-        <li><a href="https://www.threads.com/share/IFAVO0kEb">Agentic &amp; RE Pipelines</a><span>RE Exambrowser with VM</span></li>
-      </ul>
-    </section>
+      <section>
+        <h3>Linimasa</h3>
+        <ol class="timeline">
+          <li>
+            <span class="tl-tag">Pendidikan dasar — MI</span>
+            <p class="tl-title">MIN 1 Tangerang</p>
+            <p class="tl-desc">Madrasah Ibtidaiyah negeri di Kadu Jaya, Kec. Curug, Kab. Tangerang, Banten. NPSN&nbsp;<span class="mono">60721226</span> · Akreditasi A.</p>
+          </li>
+          <li>
+            <span class="tl-tag">Kesetaraan — setara SMP</span>
+            <p class="tl-title">PKBM Umar Bin Abdul Aziz — Paket B</p>
+            <p class="tl-desc">Pendidikan kesetaraan jenjang menengah pertama lewat jalur pendidikan masyarakat (DIKMAS) di Cikupa, Kab. Tangerang, Banten.</p>
+          </li>
+          <li>
+            <span class="tl-tag">Kesetaraan — setara SMA · Pendidikan terakhir</span>
+            <p class="tl-title">PKBM Umar Bin Abdul Aziz — Paket C</p>
+            <p class="tl-desc">Pendidikan kesetaraan jenjang menengah atas di PKBM yang sama — PKBM swasta di Cikupa, Kab. Tangerang, Banten. NPSN&nbsp;<span class="mono">P9998221</span>.</p>
+          </li>
+          <li>
+            <span class="tl-tag">Fokus belajar — berjalan</span>
+            <p class="tl-title">Agentic engineering &amp; reverse engineering</p>
+            <p class="tl-desc">Belajar mandiri: membangun agen otonom, orkestrasi multi-model, dan riset keamanan sistem — termasuk eksperimen <em>RE Exambrowser with VM</em>.</p>
+          </li>
+        </ol>
+      </section>
 
-    <section>
-      <h2>AI Models</h2>
-      <p class="chips">DeepSeek · Qwen · GLM · Kimi · MiniMax · Doubao · Hunyuan · StepFun · LongCat · Claude · Gemini · GPT</p>
-    </section>
+      <section>
+        <h3>Data Satuan Pendidikan</h3>
+        <table class="data">
+          <caption>MIN 1 Tangerang — sumber: Data Referensi Kemendikdasmen</caption>
+          <tbody>
+            <tr>
+              <th scope="row">Nama</th>
+              <td>MIN 1 Tangerang</td>
+            </tr>
+            <tr>
+              <th scope="row">NPSN</th>
+              <td><span class="mono">60721226</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Bentuk</th>
+              <td>MI — Madrasah Ibtidaiyah</td>
+            </tr>
+            <tr>
+              <th scope="row">Jenjang</th>
+              <td>DIKDAS (Pendidikan Dasar)</td>
+            </tr>
+            <tr>
+              <th scope="row">Status</th>
+              <td>Negeri · Aktif (ODS)</td>
+            </tr>
+            <tr>
+              <th scope="row">Kementerian Pembina</th>
+              <td>Kementerian Agama</td>
+            </tr>
+            <tr>
+              <th scope="row">Akreditasi</th>
+              <td>A (2021)</td>
+            </tr>
+            <tr>
+              <th scope="row">SK Operasional</th>
+              <td>515A · 25 November 1995</td>
+            </tr>
+            <tr>
+              <th scope="row">Alamat</th>
+              <td>Jl. Bitung Cisereh No. 24, Kadu Jaya, Kec. Curug, Kab. Tangerang, Banten</td>
+            </tr>
+            <tr>
+              <th scope="row">Referensi</th>
+              <td><a href="https://referensi.data.kemendikdasmen.go.id/satpen/detail/60721226">referensi.data.kemendikdasmen.go.id — 60721226</a></td>
+            </tr>
+          </tbody>
+        </table>
 
-    <section>
-      <h2>AI Coding Tools</h2>
-      <p class="chips">VS Code</p>
-    </section>
+        <table class="data">
+          <caption>PKBM Umar Bin Abdul Aziz — sumber: Data Referensi Kemendikdasmen</caption>
+          <tbody>
+            <tr>
+              <th scope="row">Nama</th>
+              <td>PKBM Umar Bin Abdul Aziz</td>
+            </tr>
+            <tr>
+              <th scope="row">NPSN</th>
+              <td><span class="mono">P9998221</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Bentuk</th>
+              <td>PKBM — Pusat Kegiatan Belajar Masyarakat</td>
+            </tr>
+            <tr>
+              <th scope="row">Jenjang</th>
+              <td>DIKMAS (Pendidikan Masyarakat) — jalur kesetaraan</td>
+            </tr>
+            <tr>
+              <th scope="row">Status</th>
+              <td>Swasta · Aktif (OdS)</td>
+            </tr>
+            <tr>
+              <th scope="row">Akreditasi</th>
+              <td>B</td>
+            </tr>
+            <tr>
+              <th scope="row">Berdiri</th>
+              <td>1 Desember 2015</td>
+            </tr>
+            <tr>
+              <th scope="row">Alamat</th>
+              <td>Kp. Cikupa Induk No. 1, RT 012/RW 005, Kel. Sukamulya, Kec. Cikupa, Kab. Tangerang, Banten 15710</td>
+            </tr>
+            <tr>
+              <th scope="row">Referensi</th>
+              <td><a href="https://referensi.data.kemendikdasmen.go.id/satpen/detail/P9998221">referensi.data.kemendikdasmen.go.id — P9998221</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
 
-    <section>
-      <h2>AI Agents</h2>
-      <p class="chips">Hermes Agent · Codex · OpenCode · 9router · Antigravity</p>
-    </section>
+    </div>
 
-    <section>
-      <h2>Programming Languages</h2>
-      <p class="chips">Python · HTML · CSS · JavaScript · Node.js</p>
-    </section>
+    <footer class="colophon">
+      <p>© 2026 Muhammad Ridho Aditiya Saputra</p>
+      <p><a href="#lembar-3">← Lembar 3</a> · <a href="#lembar-1">Daftar isi</a></p>
+    </footer>
 
-    <section>
-      <h2>OS</h2>
-      <p class="chips">Windows · Linux (Debian)</p>
-    </section>
-
-    <section>
-      <h2>Repositori</h2>
-      <ul class="rows">
-        <li><a href="https://github.com/aditiya-sapoy/aditiya-sapoy.github.io">aditiya-sapoy.github.io</a><span>halaman ini</span></li>
-        <li><a href="https://github.com/aditiya-sapoy/aditiya-sapoy">aditiya-sapoy</a><span>profil &amp; README GitHub</span></li>
-      </ul>
-    </section>
-
-  </div>
-
-  <footer class="colophon">
-    <p>© 2026 Muhammad Ridho Aditiya Saputra</p>
-    <p><a href="https://github.com/aditiya-sapoy/aditiya-sapoy.github.io">Sumber halaman</a></p>
-  </footer>
+  </article>
 
 </main>
 </body>
