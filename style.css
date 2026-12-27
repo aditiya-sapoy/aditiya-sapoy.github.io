@@ -30,9 +30,8 @@ main {
 
 .layout {
   display: grid;
-  grid-template-columns: 1fr 1.25fr;
-  gap: 4rem;
-  align-items: start;
+  grid-template-columns: 1fr;
+  gap: 3rem;
 }
 
 h1 {
@@ -52,7 +51,12 @@ h1 {
 .where { margin: 0 0 0.75rem; color: var(--muted); font-size: 0.9rem; }
 .links { margin: 0; font-size: 0.9rem; }
 
-.right { display: flex; flex-direction: column; gap: 2.5rem; }
+.right {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem 1rem;
+}
+.right > .grid { grid-column: 1 / -1; }
 
 .grid {
   display: grid;
@@ -109,5 +113,6 @@ p { margin: 0; }
   .grid { grid-template-columns: 1fr; }
   .box:nth-child(3) { grid-column: auto; flex-direction: column; align-items: flex-start; }
   .box:nth-child(3) img { margin-bottom: 0.75rem; margin-right: 0; }
+  .right { grid-template-columns: 1fr; }
   h1 { font-size: 2.6rem; }
 }
