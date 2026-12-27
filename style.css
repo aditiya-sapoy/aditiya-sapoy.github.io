@@ -67,6 +67,7 @@ h1 {
   display: block;
   margin-bottom: 0.5rem;
 }
+.meta { display: flex; flex-direction: column; }
 .box-title { font-weight: 600; font-size: 0.9rem; display: block; }
 .box-desc { color: var(--muted); font-size: 0.8rem; display: block; }
 
