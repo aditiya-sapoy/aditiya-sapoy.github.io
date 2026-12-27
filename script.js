@@ -6,6 +6,18 @@ document.querySelectorAll('a[href^="http"]').forEach(a => {
   }
 });
 
+// Cegah hash URL (#lembar-1 dst) muncul di address bar saat tautan internal diklik.
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const id = a.getAttribute('href').slice(1);
+    const target = document.getElementById(id);
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth' });
+    }
+  });
+});
+
 // Mode terang / gelap — satu tombol global di atas dokumen.
 (() => {
   const root = document.documentElement;
@@ -58,6 +70,29 @@ document.querySelectorAll('a[href^="http"]').forEach(a => {
   const AVATAR_PREFIX = 'https://cdn.discordapp.com/widget-avatars/';
   const MAX_FACES = 5;
   const REFRESH_MS = 60000;
+
+  // Waktu pembaruan selalu ditampilkan dalam WIB (UTC+7) agar konsisten.
+  const timeFmt = new Intl.DateTimeFormat('id-ID', {
+    hour: '2-digit',
+    minute: '2-digit',
+    second: '2-digit',
+    hourCycle: 'h23',
+    timeZone: 'Asia/Jakarta'
+  });
+  const fullFmt = new Intl.DateTimeFormat('id-ID', {
+    dateStyle: 'long',
+    timeStyle: 'medium',
+    timeZone: 'Asia/Jakarta'
+  });
+  const clock = date => `${timeFmt.format(date).replace(/\./g, ':')} WIB`;
+
+  const setUpdated = (item, text, date, title) => {
+    const el = item.querySelector('[data-live-updated]');
+    if (!el) return;
+    el.textContent = text;
+    if (date) el.dateTime = date.toISOString();
+    if (title) el.title = title;
+  };
 
   const isBot = name => BOT_NAMES.has(name) || /^Jockie Music \(\d+\)$/.test(name);
   const cleanText = value => (typeof value === 'string' ? value.trim().slice(0, 60) : '');
@@ -134,15 +169,18 @@ document.querySelectorAll('a[href^="http"]').forEach(a => {
 
     if (state === 'ok') {
       const filtered = item.dataset.counted === 'members';
+      item.dataset.stale = 'false';
       if (num) num.textContent = String(count);
       if (note) note.textContent = filtered ? 'tanpa bot' : 'dari widget';
       if (stat) stat.title = `Widget Discord: ${count} anggota online (${filtered ? 'tanpa bot' : 'termasuk bot'}); daftar dari widget bisa terbatas`;
     } else if (state === 'error') {
+      delete item.dataset.stale;
       if (num) num.textContent = '—';
       if (note) note.textContent = 'tidak tersedia';
       if (strip) strip.hidden = true;
       if (stat) stat.removeAttribute('title');
     } else {
+      delete item.dataset.stale;
       if (num) num.textContent = '—';
       if (note) note.textContent = 'memuat…';
       if (stat) stat.removeAttribute('title');
@@ -178,7 +216,15 @@ document.querySelectorAll('a[href^="http"]').forEach(a => {
         throw new Error('Data widget kosong');
       }
 
+      const now = new Date();
+      item._liveAt = now;
       setState(item, 'ok', count);
+      setUpdated(
+        item,
+        `Diperbarui ${clock(now)}`,
+        now,
+        `Data widget Discord diperbarui ${fullFmt.format(now)} WIB`
+      );
       if (item.dataset.counted === 'members') {
         const sig = [count, ...humans.slice(0, MAX_FACES).map(m =>
           [m.username, m.status, m.game && m.game.name || '', m.avatar_url || ''].join('|')
@@ -192,8 +238,27 @@ document.querySelectorAll('a[href^="http"]').forEach(a => {
         if (strip) strip.hidden = true;
       }
     } catch (err) {
-      // Pembaruan berkala gagal: biarkan angka dan strip terakhir yang masih valid.
-      if (item.dataset.state !== 'ok') setState(item, 'error');
+      // Pembaruan berkala gagal: biarkan angka dan strip terakhir yang masih valid,
+      // tetapi perbarui keterangan waktu agar kegagalan terlihat.
+      const now = new Date();
+      if (item.dataset.state === 'ok') {
+        const last = item._liveAt;
+        item.dataset.stale = 'true';
+        setUpdated(
+          item,
+          `Gagal memperbarui ${clock(now)} — menampilkan data ${last ? clock(last) : 'terakhir'}`,
+          now,
+          `Pembaruan gagal ${fullFmt.format(now)} WIB; data terakhir ${last ? `${fullFmt.format(last)} WIB` : 'tidak diketahui'}`
+        );
+      } else {
+        setState(item, 'error');
+        setUpdated(
+          item,
+          `Gagal memuat ${clock(now)} — widget tidak tersedia`,
+          now,
+          `Widget tidak dapat dimuat pada ${fullFmt.format(now)} WIB`
+        );
+      }
     }
   };
 

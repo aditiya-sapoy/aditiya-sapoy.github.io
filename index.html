@@ -157,7 +157,7 @@
               <span class="toc-num">Lembar 2</span>
               <span class="toc-body">
                 <span class="toc-name">Repositori &amp; Proyek</span>
-                <span class="toc-desc">Tiga repositori GitHub — termasuk Mirai Bot — dan proyek yang sedang dibangun.</span>
+                <span class="toc-desc">Tiga repositori GitHub dan tiga proyek berjalan — README, screenshot, arsitektur, hasil, dan status.</span>
               </span>
               <span class="toc-arrow" aria-hidden="true">→</span>
             </a>
@@ -167,7 +167,7 @@
               <span class="toc-num">Lembar 3</span>
               <span class="toc-body">
                 <span class="toc-name">Tools &amp; Perangkat</span>
-                <span class="toc-desc">Deskripsi 25 tools: AI Models, AI Coding Tools, AI Agents, bahasa pemrograman, dan OS.</span>
+                <span class="toc-desc">25 tools dengan tiga tingkat penggunaan — dikuasai, rutin, pernah dicoba — dari AI Models sampai OS.</span>
               </span>
               <span class="toc-arrow" aria-hidden="true">→</span>
             </a>
@@ -199,8 +199,8 @@
                 <span class="live-sub">Holistic Health Community</span>
               </p>
               <p class="live-stat" aria-live="polite">
-                <span class="live-num" data-live-count>—</span>
-                <span class="live-unit">online</span>
+                <span class="live-stat-label">Online sekarang</span>
+                <span class="live-count"><span class="live-num" data-live-count>—</span><span class="live-unit">anggota online</span></span>
                 <span class="live-note" data-live-note></span>
               </p>
             </div>
@@ -208,6 +208,7 @@
               <div class="live-strip" data-live-strip hidden></div>
               <p class="live-cta"><a href="https://discord.com/invite/WSGKRcxb">Gabung Discord</a><span class="sep" aria-hidden="true"> · </span><a href="https://helixdc.web.id/">Situs komunitas</a></p>
             </div>
+            <p class="live-updated-line"><time class="live-updated" data-live-updated>Memuat data widget…</time></p>
           </li>
           <li class="live-item" data-discord-widget="1260854220236783626">
             <div class="live-head">
@@ -220,8 +221,8 @@
                 <span class="live-sub">Komunitas · Gaming · Anime</span>
               </p>
               <p class="live-stat" aria-live="polite">
-                <span class="live-num" data-live-count>—</span>
-                <span class="live-unit">online</span>
+                <span class="live-stat-label">Online sekarang</span>
+                <span class="live-count"><span class="live-num" data-live-count>—</span><span class="live-unit">anggota online</span></span>
                 <span class="live-note" data-live-note></span>
               </p>
             </div>
@@ -229,9 +230,10 @@
               <div class="live-strip" data-live-strip hidden></div>
               <p class="live-cta"><a href="https://discord.com/invite/uZx8rcHt">Gabung Discord</a></p>
             </div>
+            <p class="live-updated-line"><time class="live-updated" data-live-updated>Memuat data widget…</time></p>
           </li>
         </ul>
-        <p class="live-source">Angka dan avatar diambil langsung di peramban dari widget JSON Discord (<span class="mono">widget.json</span>) tanpa bot, lalu diperbarui berkala. Daftar anggota dari widget bisa terbatas dan tidak selalu mewakili seluruh anggota yang online; sorot avatar untuk melihat nama dan aktivitasnya.</p>
+        <p class="live-source">Angka online dihitung dari widget JSON Discord (<span class="mono">widget.json</span>) — bot disaring dari daftar anggota, dan bila widget hanya mengirim angka total, angka total itu yang dipakai. Data diperbarui otomatis tiap ±60 detik dengan waktu WIB (UTC+7); bila pembaruan gagal, angka terakhir yang valid dipertahankan. Daftar anggota dari widget bisa terbatas dan tidak selalu mewakili seluruh anggota yang online; sorot avatar untuk melihat nama dan aktivitasnya.</p>
       </section>
     </div>
 
@@ -255,7 +257,7 @@
     <header class="chapter">
       <p class="chapter-kicker">Lembar 2 · Daftar</p>
       <h2 class="chapter-title" id="judul-lembar-2">Repositori &amp; Proyek</h2>
-      <p class="chapter-lede">Repositori publik di GitHub dan proyek yang sedang dikerjakan.</p>
+      <p class="chapter-lede">Tiga repositori publik di GitHub dan tiga proyek yang sedang berjalan — masing-masing dengan ringkasan README, screenshot, arsitektur, hasil, dan status terkini.</p>
     </header>
 
     <div class="sections">
@@ -263,26 +265,61 @@
       <section>
         <h3>Repositori GitHub</h3>
         <ul class="entries">
-          <li>
-            <div class="entry-head">
-              <a class="entry-title mono" href="https://github.com/aditiya-sapoy/aditiya-sapoy.github.io">aditiya-sapoy/aditiya-sapoy.github.io</a>
-              <span class="entry-meta">Halaman ini · GitHub Pages</span>
+          <li class="project">
+            <figure class="project-shot">
+              <img src="assets/projects/situs.jpg" width="640" height="427" alt="Tangkapan layar Lembar 1 situs dokumen ini: kop, banner, nama, dan tombol tema" loading="lazy" decoding="async">
+            </figure>
+            <div class="project-main">
+              <div class="entry-head">
+                <a class="entry-title mono" href="https://github.com/aditiya-sapoy/aditiya-sapoy.github.io">aditiya-sapoy/aditiya-sapoy.github.io</a>
+                <span class="entry-meta">Halaman ini · GitHub Pages</span>
+              </div>
+              <p class="entry-desc">Situs dokumen profil empat lembar bergaya terbitan hitam putih — identitas, repositori &amp; proyek, tools, dan pendidikan — dengan mode terang/gelap, cetak, Live Community, dan ikon brand yang tersimpan lokal.</p>
+              <dl class="project-facts">
+                <div><dt>Status</dt><dd><span class="status" data-status="aktif">Aktif</span> — terbit di GitHub Pages dan terus dirapikan.</dd></div>
+                <div><dt>README</dt><dd>Empat lembar, struktur berkas statis, dan cara menjalankan lokal tanpa build (<span class="mono">README.md</span>).</dd></div>
+                <div><dt>Arsitektur</dt><dd>Statis tanpa build: <span class="mono">index.html</span> (4 lembar), <span class="mono">style.css</span> (tema, cetak, multi-kolom), <span class="mono">script.js</span> (tema + Live Community), <span class="mono">assets/</span> lokal.</dd></div>
+                <div><dt>Hasil</dt><dd>Halaman ini — bisa dicetak, mode terang/gelap, multi-kolom di layar lebar, dan angka Live Community yang hidup. <a href="https://aditiya-sapoy.github.io/">Buka situs</a>.</dd></div>
+              </dl>
             </div>
-            <p class="entry-desc">Situs dokumen profil ini: identitas, repositori &amp; proyek, tools, dan pendidikan dalam gaya dokumen hitam putih — dengan mode terang/gelap dan ikon brand yang seluruhnya tersimpan lokal.</p>
           </li>
-          <li>
-            <div class="entry-head">
-              <a class="entry-title mono" href="https://github.com/aditiya-sapoy/aditiya-sapoy">aditiya-sapoy/aditiya-sapoy</a>
-              <span class="entry-meta">Repo profil · README</span>
+
+          <li class="project">
+            <figure class="project-shot">
+              <img src="assets/projects/repo-profil.jpg" width="640" height="427" alt="Tangkapan layar halaman profil GitHub aditiya-sapoy dengan README dan badge tautan" loading="lazy" decoding="async">
+            </figure>
+            <div class="project-main">
+              <div class="entry-head">
+                <a class="entry-title mono" href="https://github.com/aditiya-sapoy/aditiya-sapoy">aditiya-sapoy/aditiya-sapoy</a>
+                <span class="entry-meta">Repo profil · README</span>
+              </div>
+              <p class="entry-desc">Repositori profil GitHub: README utama, banner, dan ikon pendukung (flag change mark).</p>
+              <dl class="project-facts">
+                <div><dt>Status</dt><dd><span class="status" data-status="aktif">Aktif</span> — tampil sebagai halaman depan profil GitHub @aditiya-sapoy.</dd></div>
+                <div><dt>README</dt><dd>Banner, sapaan, badge tautan (situs, Discord, Threads, Instagram), Education &amp; Background, Currently Building, Core Focus, dan rak 25 ikon tools.</dd></div>
+                <div><dt>Arsitektur</dt><dd><span class="mono">README.md</span> + <span class="mono">assets/flag-change-mark.png</span> + <span class="mono">icons/</span> (<span class="mono">hermes.svg</span>, <span class="mono">9router.svg</span>); ikon lain dimuat dari thesvg.org.</dd></div>
+                <div><dt>Hasil</dt><dd>Tampil di GitHub dengan badge yang bisa diklik; sebagian badge pihak ketiga (shields.io) sesekali gagal dimuat. <a href="https://github.com/aditiya-sapoy">Lihat profil</a>.</dd></div>
+              </dl>
             </div>
-            <p class="entry-desc">Repositori profil GitHub: README utama, banner, dan ikon pendukung (flag change mark).</p>
           </li>
-          <li>
-            <div class="entry-head">
-              <a class="entry-title mono" href="https://github.com/helix-dcid/mirai-bot">helix-dcid/mirai-bot</a>
-              <span class="entry-meta">Python · MIT · v4.4.0</span>
+
+          <li class="project">
+            <figure class="project-shot">
+              <img src="assets/projects/mirai-bot.jpg" width="640" height="427" alt="Tangkapan layar repositori helix-dcid/mirai-bot di GitHub: daftar berkas dan panel About" loading="lazy" decoding="async">
+            </figure>
+            <div class="project-main">
+              <div class="entry-head">
+                <a class="entry-title mono" href="https://github.com/helix-dcid/mirai-bot">helix-dcid/mirai-bot</a>
+                <span class="entry-meta">Python · MIT · v4.4.0</span>
+              </div>
+              <p class="entry-desc">Mirai Helix — asisten AI resmi komunitas H.E.L.I.X di Discord. Bot kesehatan dan pendamping emosional dengan multi-provider AI (Gemini, Groq, DeepSeek via NVIDIA NIM), function calling, memori Micro-RAG, analisis batch, dan sistem plugin yang bisa di-hot-reload.</p>
+              <dl class="project-facts">
+                <div><dt>Status</dt><dd><span class="status" data-status="aktif">Aktif dikembangkan</span> — v4.4.0; 56 commit, commit terakhir 25 Juli 2026.</dd></div>
+                <div><dt>README</dt><dd>“Active Development — v4.4.0”: 16 fitur utama, prasyarat, konfigurasi <span class="mono">.env</span>, daftar slash command, dan struktur direktori.</dd></div>
+                <div><dt>Arsitektur</dt><dd><span class="mono">main.py</span> → <span class="mono">core/router.py</span> → <span class="mono">commands/</span>, <span class="mono">services/</span>, <span class="mono">plugins/</span> (auto-discover, hot-reload, circuit breaker); <span class="mono">ai/</span> menyatukan Gemini, DeepSeek NIM, BMKG, web search 3-tier, CrossRef, YouTube; <span class="mono">tools/</span> untuk Micro-RAG, kompaksi konteks, dan batch.</dd></div>
+                <div><dt>Hasil</dt><dd>Asisten AI resmi H.E.L.I.X: <span class="mono">/ask</span>, <span class="mono">/cuaca</span>, <span class="mono">/search</span>, <span class="mono">/deepseek</span>, <span class="mono">/plugin</span>; lisensi MIT. <a href="https://github.com/helix-dcid/mirai-bot#readme">Baca README</a>.</dd></div>
+              </dl>
             </div>
-            <p class="entry-desc">Mirai Helix — asisten AI resmi komunitas H.E.L.I.X di Discord. Bot kesehatan dan pendamping emosional dengan multi-provider AI (Gemini, Groq, DeepSeek via NVIDIA NIM), function calling (BMKG, web search, jurnal CrossRef, transkrip YouTube), memori Micro-RAG, analisis batch, dan sistem plugin yang bisa di-hot-reload.</p>
           </li>
         </ul>
       </section>
@@ -290,26 +327,61 @@
       <section>
         <h3>Sedang Dibangun</h3>
         <ul class="entries">
-          <li>
-            <div class="entry-head">
-              <a class="entry-title" href="https://raudhatul-ulum.pages.dev/">Situs Ponpes Raudhatul Ulum</a>
-              <span class="entry-meta">Cipeundeuy, Jambe · migrasi ke ponpes.id</span>
+          <li class="project">
+            <figure class="project-shot">
+              <img src="assets/projects/raudhatul-ulum.jpg" width="640" height="427" alt="Tangkapan layar beranda situs PP. Raudhatul Ulum: judul, tombol pendaftaran, dan foto santri" loading="lazy" decoding="async">
+            </figure>
+            <div class="project-main">
+              <div class="entry-head">
+                <a class="entry-title" href="https://raudhatul-ulum.pages.dev/">Situs Ponpes Raudhatul Ulum</a>
+                <span class="entry-meta">Cipeundeuy, Jambe · migrasi ke ponpes.id</span>
+              </div>
+              <p class="entry-desc">Situs pondok pesantren di Kp. Cipeundeuy, Ranca Buaya, Kec. Jambe, Kab. Tangerang: profil, program Tahfidz &amp; Kitab Kuning serta pendidikan formal, dokumentasi, dan pendaftaran lewat WhatsApp.</p>
+              <dl class="project-facts">
+                <div><dt>Status</dt><dd><span class="status" data-status="jalan">Berjalan · migrasi</span> — situs sudah online di <span class="mono">raudhatul-ulum.pages.dev</span>; migrasi ke domain akhir <span class="mono">ponpes.id</span> belum selesai.</dd></div>
+                <div><dt>README</dt><dd>Belum ada repo/README publik — ringkasan di kartu ini diambil dari isi situs yang terbit.</dd></div>
+                <div><dt>Arsitektur</dt><dd>Situs statis multi-bagian: seksi Beranda, Profil, Program, Dokumentasi, Pendaftaran, dan Kontak; <span class="mono">style.css</span> + <span class="mono">script.js</span> sendiri, ikon Font Awesome via CDN, foto santri lokal.</dd></div>
+                <div><dt>Hasil</dt><dd>Beranda menampilkan profil pondok, program, dan CTA pendaftaran lewat WhatsApp (0812-1162-0811). <a href="https://raudhatul-ulum.pages.dev/">Buka situs</a>.</dd></div>
+              </dl>
             </div>
-            <p class="entry-desc">Situs pondok pesantren di Cipeundeuy, Jambe, Kab. Tangerang; sedang dimigrasikan ke domain akhir <span class="mono">ponpes.id</span>.</p>
           </li>
-          <li>
-            <div class="entry-head">
-              <a class="entry-title" href="https://www.threads.com/share/IFAVO0kEb">Agentic &amp; RE Pipelines</a>
-              <span class="entry-meta">RE Exambrowser with VM</span>
+
+          <li class="project">
+            <figure class="project-shot">
+              <img src="assets/projects/agentic-re.jpg" width="640" height="427" alt="Tangkapan layar postingan Threads ridho_opserkl tentang RE Exambrowser with VM beserta foto layar eksperimen" loading="lazy" decoding="async">
+            </figure>
+            <div class="project-main">
+              <div class="entry-head">
+                <a class="entry-title" href="https://www.threads.com/share/IFAVO0kEb">Agentic &amp; RE Pipelines</a>
+                <span class="entry-meta">RE Exambrowser with VM</span>
+              </div>
+              <p class="entry-desc">Sistem agen otonom dan riset keamanan sistem; eksperimen <em>RE Exambrowser with VM</em> telah selesai dan kode hasil bongkar dipublikasikan di komentar.</p>
+              <dl class="project-facts">
+                <div><dt>Status</dt><dd><span class="status" data-status="selesai">Selesai</span> — eksperimen reverse engineering exambrowser with VM selesai; kode hasil bongkar telah dipublikasikan di kolom komentar postingan.</dd></div>
+                <div><dt>README</dt><dd>Tidak ada README repo publik — dokumentasi dan kode hasil bongkar dibagikan di postingan Threads (93,3 rb tayangan) beserta komentarnya.</dd></div>
+                <div><dt>Arsitektur</dt><dd>Pipeline agen otonom dan riset keamanan sistem; studi kasus <em>RE Exambrowser with VM</em> menganalisis exambrowser di dalam mesin virtual, dengan kode hasil bongkar yang dipublikasikan langsung di komentar.</dd></div>
+                <div><dt>Hasil</dt><dd>Eksperimen selesai; kode hasil bongkar dipublikasikan di kolom komentar postingan Threads (93,3 rb tayangan). <a href="https://www.threads.com/share/IFAVO0kEb">Lihat postingan &amp; komentar</a>.</dd></div>
+              </dl>
             </div>
-            <p class="entry-desc">Sistem agen otonom dan riset keamanan sistem; cuplikan eksperimen <em>RE Exambrowser with VM</em> dibagikan lewat Threads.</p>
           </li>
-          <li>
-            <div class="entry-head">
-              <a class="entry-title" href="https://helixdc.web.id/">H.E.L.I.X — Holistic Health Community</a>
-              <span class="entry-meta">Komunitas · Discord</span>
+
+          <li class="project">
+            <figure class="project-shot">
+              <img src="assets/projects/helix.jpg" width="640" height="427" alt="Tangkapan layar beranda situs H.E.L.I.X: judul Tumbuh bersama H.E.L.I.X dan ilustrasi tiga lingkaran" loading="lazy" decoding="async">
+            </figure>
+            <div class="project-main">
+              <div class="entry-head">
+                <a class="entry-title" href="https://helixdc.web.id/">H.E.L.I.X — Holistic Health Community</a>
+                <span class="entry-meta">Komunitas · Discord</span>
+              </div>
+              <p class="entry-desc">Komunitas kesehatan digital yang inklusif dan gratis di Discord — ruang diskusi dan dukungan untuk kesehatan fisik, mental, dan kognitif.</p>
+              <dl class="project-facts">
+                <div><dt>Status</dt><dd><span class="status" data-status="aktif">Aktif</span> — komunitas, situs, dan bot Mirai berjalan; pengembangan situs dan bot berlanjut (v4.4.0).</dd></div>
+                <div><dt>README</dt><dd>Belum ada repo publik untuk situs; README publik yang ada adalah milik bot di <span class="mono">helix-dcid/mirai-bot</span>.</dd></div>
+                <div><dt>Arsitektur</dt><dd>Situs multi-halaman (beranda, agenda, aturan, level, FAQ, staf) dengan font DM Serif/DM Sans, Swiper, dan widget Discord; ekosistemnya: server Discord + situs <span class="mono">helixdc.web.id</span> + bot Python Mirai Helix.</dd></div>
+                <div><dt>Hasil</dt><dd>Situs terbit di <span class="mono">helixdc.web.id</span>; Discord terbuka untuk umum dan jumlah anggota online-nya tampil di Live Community Lembar 1. <a href="https://helixdc.web.id/">Buka situs</a>.</dd></div>
+              </dl>
             </div>
-            <p class="entry-desc">Komunitas kesehatan digital yang inklusif dan gratis di Discord — ruang diskusi dan dukungan untuk kesehatan fisik, mental, dan kognitif.</p>
           </li>
         </ul>
       </section>
@@ -336,63 +408,73 @@
     <header class="chapter">
       <p class="chapter-kicker">Lembar 3 · Deskriptif</p>
       <h2 class="chapter-title" id="judul-lembar-3">Tools &amp; Perangkat</h2>
-      <p class="chapter-lede">Perangkat yang dipakai sehari-hari — model AI, alat ngoding, agen, bahasa pemrograman, dan sistem operasi.</p>
+      <p class="chapter-lede">Perangkat yang dipakai — model AI, alat ngoding, agen, bahasa pemrograman, dan sistem operasi — dibedakan dalam tiga tingkat penggunaan: dikuasai, rutin, dan pernah dicoba.</p>
     </header>
 
     <div class="sections">
 
+      <aside class="tier-key" aria-label="Tingkat penggunaan tools">
+        <p class="tier-key-title">Tingkat penggunaan</p>
+        <ul class="tier-key-list">
+          <li><span class="tier tier-3">Dikuasai</span><span class="tier-key-desc">Alur kerja dikuasai penuh; dipakai sehari-hari untuk pekerjaan utama.</span></li>
+          <li><span class="tier tier-2">Rutin</span><span class="tier-key-desc">Dipakai teratur untuk tugas atau proyek nyata; kemahiran masih terus dilatih.</span></li>
+          <li><span class="tier tier-1">Pernah dicoba</span><span class="tier-key-desc">Sudah dijalankan atau diuji; belum masuk alur kerja harian.</span></li>
+        </ul>
+        <p class="tier-key-note">Penilaian mengikuti frekuensi pemakaian dan bukti proyek di halaman ini, bukan sertifikasi. <strong>2 dikuasai · 12 rutin · 11 pernah dicoba.</strong></p>
+      </aside>
+
       <section>
         <h3>AI Models</h3>
         <ul class="tools">
-          <li><img src="assets/icons/deepseek.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">DeepSeek</span><span class="tool-desc">Model reasoning dan koding open-weight; sering dipakai untuk tugas analisis berat.</span></div></li>
-          <li><img src="assets/icons/qwen.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Qwen</span><span class="tool-desc">Keluarga model open-weight dari Alibaba, kuat untuk koding dan multibahasa.</span></div></li>
-          <li><img src="assets/icons/glm.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">GLM</span><span class="tool-desc">Model dwibahasa dari Zhipu AI (Z.ai) untuk percakapan, koding, dan agen.</span></div></li>
-          <li><img src="assets/icons/kimi.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Kimi</span><span class="tool-desc">Model dari Moonshot AI dengan jendela konteks panjang untuk dokumen besar.</span></div></li>
-          <li><img src="assets/icons/minimax.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">MiniMax</span><span class="tool-desc">Keluarga model multimodal dan agen dari MiniMax.</span></div></li>
-          <li><img src="assets/icons/doubao.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Doubao</span><span class="tool-desc">Model AI dari ByteDance, tersedia lewat Volcano Engine.</span></div></li>
-          <li><img src="assets/icons/hunyuan.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Hunyuan</span><span class="tool-desc">Keluarga model besar dari Tencent.</span></div></li>
-          <li><img src="assets/icons/stepfun.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">StepFun</span><span class="tool-desc">Model dan API dari StepFun untuk percakapan, koding, dan agen.</span></div></li>
-          <li><img src="assets/icons/longcat.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">LongCat</span><span class="tool-desc">Model AI open-source dari Meituan.</span></div></li>
-          <li><img src="assets/icons/claude.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Claude</span><span class="tool-desc">Model dari Anthropic yang fokus pada koding, penalaran, dan alur kerja agen.</span></div></li>
-          <li><img src="assets/icons/gemini.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Gemini</span><span class="tool-desc">Model multimodal dari Google DeepMind.</span></div></li>
-          <li><img src="assets/icons/gpt.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">GPT</span><span class="tool-desc">Keluarga model dari OpenAI untuk teks, koding, dan multimodal.</span></div></li>
+          <li data-tier="3"><img src="assets/icons/deepseek.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">DeepSeek</span><span class="tier tier-3">Dikuasai</span></span><span class="tool-desc">Model reasoning dan koding open-weight; sering dipakai untuk tugas analisis berat.</span></div></li>
+          <li data-tier="2"><img src="assets/icons/claude.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">Claude</span><span class="tier tier-2">Rutin</span></span><span class="tool-desc">Model dari Anthropic yang fokus pada koding, penalaran, dan alur kerja agen.</span></div></li>
+          <li data-tier="2"><img src="assets/icons/gemini.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">Gemini</span><span class="tier tier-2">Rutin</span></span><span class="tool-desc">Model multimodal dari Google DeepMind.</span></div></li>
+          <li data-tier="2"><img src="assets/icons/gpt.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">GPT</span><span class="tier tier-2">Rutin</span></span><span class="tool-desc">Keluarga model dari OpenAI untuk teks, koding, dan multimodal.</span></div></li>
+          <li data-tier="1"><img src="assets/icons/qwen.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">Qwen</span><span class="tier tier-1">Pernah dicoba</span></span><span class="tool-desc">Keluarga model open-weight dari Alibaba, kuat untuk koding dan multibahasa.</span></div></li>
+          <li data-tier="1"><img src="assets/icons/glm.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">GLM</span><span class="tier tier-1">Pernah dicoba</span></span><span class="tool-desc">Model dwibahasa dari Zhipu AI (Z.ai) untuk percakapan, koding, dan agen.</span></div></li>
+          <li data-tier="1"><img src="assets/icons/kimi.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">Kimi</span><span class="tier tier-1">Pernah dicoba</span></span><span class="tool-desc">Model dari Moonshot AI dengan jendela konteks panjang untuk dokumen besar.</span></div></li>
+          <li data-tier="1"><img src="assets/icons/minimax.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">MiniMax</span><span class="tier tier-1">Pernah dicoba</span></span><span class="tool-desc">Keluarga model multimodal dan agen dari MiniMax.</span></div></li>
+          <li data-tier="1"><img src="assets/icons/doubao.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">Doubao</span><span class="tier tier-1">Pernah dicoba</span></span><span class="tool-desc">Model AI dari ByteDance, tersedia lewat Volcano Engine.</span></div></li>
+          <li data-tier="1"><img src="assets/icons/hunyuan.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">Hunyuan</span><span class="tier tier-1">Pernah dicoba</span></span><span class="tool-desc">Keluarga model besar dari Tencent.</span></div></li>
+          <li data-tier="1"><img src="assets/icons/stepfun.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">StepFun</span><span class="tier tier-1">Pernah dicoba</span></span><span class="tool-desc">Model dan API dari StepFun untuk percakapan, koding, dan agen.</span></div></li>
+          <li data-tier="1"><img src="assets/icons/longcat.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">LongCat</span><span class="tier tier-1">Pernah dicoba</span></span><span class="tool-desc">Model AI open-source dari Meituan.</span></div></li>
         </ul>
       </section>
 
       <section>
         <h3>AI Coding Tools</h3>
         <ul class="tools">
-          <li><img src="assets/icons/vscode.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">VS Code</span><span class="tool-desc">Editor kode sumber dari Microsoft; ringan, kaya ekstensi, dan jadi lingkungan kerja utama.</span></div></li>
+          <li data-tier="1"><img src="assets/icons/vscode.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">VS Code</span><span class="tier tier-1">Pernah dicoba</span></span><span class="tool-desc">Editor kode sumber dari Microsoft; jarang dipakai dan belum masuk alur kerja harian.</span></div></li>
         </ul>
       </section>
 
       <section>
         <h3>AI Agents</h3>
         <ul class="tools">
-          <li><img src="assets/icons/hermes.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Hermes Agent</span><span class="tool-desc">Agen AI open-source dari Nous Research dengan loop belajar mandiri: menyimpan memori, membuat skill dari pengalaman, dan terus membaik saat dipakai.</span></div></li>
-          <li><img src="assets/icons/codex.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Codex</span><span class="tool-desc">Agen koding dari OpenAI yang membantu menulis, meninjau, dan menjalankan perubahan kode.</span></div></li>
-          <li><img src="assets/icons/opencode.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">OpenCode</span><span class="tool-desc">Agen koding open-source berbasis terminal dengan antarmuka TUI.</span></div></li>
-          <li><img src="assets/icons/9router.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">9router</span><span class="tool-desc">Router AI gratis dengan auto-fallback ke model gratis/murah; menghubungkan alat koding ke banyak penyedia lewat satu endpoint.</span></div></li>
-          <li><img src="assets/icons/antigravity.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Antigravity</span><span class="tool-desc">IDE agentic dari Google untuk membangun aplikasi bersama agen AI.</span></div></li>
+          <li data-tier="2"><img src="assets/icons/hermes.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">Hermes Agent</span><span class="tier tier-2">Rutin</span></span><span class="tool-desc">Agen AI open-source dari Nous Research dengan loop belajar mandiri: menyimpan memori, membuat skill dari pengalaman, dan terus membaik saat dipakai.</span></div></li>
+          <li data-tier="2"><img src="assets/icons/codex.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">Codex</span><span class="tier tier-2">Rutin</span></span><span class="tool-desc">Agen koding dari OpenAI yang membantu menulis, meninjau, dan menjalankan perubahan kode.</span></div></li>
+          <li data-tier="2"><img src="assets/icons/opencode.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">OpenCode</span><span class="tier tier-2">Rutin</span></span><span class="tool-desc">Agen koding open-source berbasis terminal dengan antarmuka TUI.</span></div></li>
+          <li data-tier="2"><img src="assets/icons/9router.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">9router</span><span class="tier tier-2">Rutin</span></span><span class="tool-desc">Router AI gratis dengan auto-fallback ke model gratis/murah; menghubungkan alat koding ke banyak penyedia lewat satu endpoint.</span></div></li>
+          <li data-tier="1"><img src="assets/icons/antigravity.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">Antigravity</span><span class="tier tier-1">Pernah dicoba</span></span><span class="tool-desc">IDE agentic dari Google untuk membangun aplikasi bersama agen AI.</span></div></li>
         </ul>
       </section>
 
       <section>
         <h3>Programming Languages</h3>
         <ul class="tools">
-          <li><img src="assets/icons/python.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Python</span><span class="tool-desc">Bahasa serbaguna untuk otomasi, backend, dan pipeline AI.</span></div></li>
-          <li><img src="assets/icons/html.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">HTML</span><span class="tool-desc">Bahasa markup standar untuk struktur halaman web.</span></div></li>
-          <li><img src="assets/icons/css.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">CSS</span><span class="tool-desc">Bahasa gaya untuk tata letak, tema, dan tampilan web.</span></div></li>
-          <li><img src="assets/icons/javascript.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">JavaScript</span><span class="tool-desc">Bahasa skrip untuk interaksi dan logika web, di klien maupun server.</span></div></li>
-          <li><img src="assets/icons/nodejs.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Node.js</span><span class="tool-desc">Runtime JavaScript di luar browser untuk backend dan perkakas CLI.</span></div></li>
+          <li data-tier="2"><img src="assets/icons/python.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">Python</span><span class="tier tier-2">Rutin</span></span><span class="tool-desc">Bahasa serbaguna untuk otomasi, backend, dan pipeline AI; dipakai di proyek Mirai, masih tahap belajar lebih lanjut.</span></div></li>
+          <li data-tier="2"><img src="assets/icons/html.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">HTML</span><span class="tier tier-2">Rutin</span></span><span class="tool-desc">Bahasa markup standar untuk struktur halaman web; dipakai di situs ini, masih tahap belajar lebih lanjut.</span></div></li>
+          <li data-tier="2"><img src="assets/icons/css.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">CSS</span><span class="tier tier-2">Rutin</span></span><span class="tool-desc">Bahasa gaya untuk tata letak, tema, dan tampilan web; dipakai di situs ini, masih tahap belajar lebih lanjut.</span></div></li>
+          <li data-tier="2"><img src="assets/icons/javascript.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">JavaScript</span><span class="tier tier-2">Rutin</span></span><span class="tool-desc">Bahasa skrip untuk interaksi dan logika web, di klien maupun server; dipakai untuk Live Community, masih tahap belajar lebih lanjut.</span></div></li>
+          <li data-tier="1"><img src="assets/icons/nodejs.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">Node.js</span><span class="tier tier-1">Pernah dicoba</span></span><span class="tool-desc">Runtime JavaScript di luar browser untuk backend dan perkakas CLI; sudah dicoba, belum jadi alur kerja harian.</span></div></li>
         </ul>
       </section>
 
       <section>
         <h3>OS</h3>
         <ul class="tools">
-          <li><img src="assets/icons/windows.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Windows</span><span class="tool-desc">Sistem operasi utama untuk kerja harian dan pengembangan.</span></div></li>
-          <li><img src="assets/icons/linux.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-name">Linux (Debian)</span><span class="tool-desc">Distribusi Linux yang stabil untuk server, VM, dan lingkungan pengujian.</span></div></li>
+          <li data-tier="3"><img src="assets/icons/windows.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">Windows</span><span class="tier tier-3">Dikuasai</span></span><span class="tool-desc">Sistem operasi utama untuk kerja harian dan pengembangan.</span></div></li>
+          <li data-tier="2"><img src="assets/icons/linux.svg" alt="" width="26" height="26" loading="lazy" decoding="async"><div><span class="tool-head"><span class="tool-name">Linux (Debian)</span><span class="tier tier-2">Rutin</span></span><span class="tool-desc">Distribusi Linux yang dipakai rutin untuk server Hermes pribadi.</span></div></li>
         </ul>
       </section>
 
