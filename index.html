@@ -3,93 +3,102 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aditiya Sapoy — Catatan Singkat</title>
+<title>Aditiya Sapoy</title>
 <style>
-  :root { --ink: #111; --paper: #fdfdfb; }
+  :root { --ink: #000; --paper: #fff; --gray: #666; }
   * { box-sizing: border-box; }
-  html { background: var(--paper); }
+  html { background: var(--paper); filter: grayscale(100%); }
   body {
     margin: 0;
     color: var(--ink);
     background: var(--paper);
-    font: 16px/1.7 ui-serif, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    font: 16px/1.65 ui-monospace, SFMono-Regular, Menlo, Monaco, monospace;
     -webkit-font-smoothing: antialiased;
   }
   main {
-    max-width: 42rem;
+    max-width: 38rem;
     margin: 0 auto;
-    padding: 5rem 1.5rem 8rem;
+    padding: 4rem 1.5rem 6rem;
+  }
+  .header {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+  }
+  .avatar {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid var(--ink);
+    filter: grayscale(100%) contrast(1.1);
+    flex: 0 0 auto;
   }
   h1 {
-    font-size: 1.9rem;
-    font-weight: 600;
-    letter-spacing: -0.01em;
-    margin: 0 0 0.25rem;
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin: 0 0 0.35rem;
   }
   .meta {
-    font: 0.85rem/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
-    color: #555;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    margin: 0 0 2.5rem;
+    font-size: 0.85rem;
+    color: var(--gray);
+    margin: 0;
   }
-  hr { border: 0; border-top: 1px solid #111; margin: 2.5rem 0; }
+  hr { border: 0; border-top: 1px solid var(--ink); margin: 2.5rem 0; }
   p { margin: 0 0 1rem; }
   section h2 {
-    font: 0.75rem/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.75rem;
     text-transform: uppercase;
     letter-spacing: 0.12em;
-    color: #555;
-    font-weight: 400;
+    color: var(--gray);
     margin: 0 0 0.75rem;
   }
   a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
-  a:hover { background: #111; color: #fdfdfb; }
-  ul { padding-left: 1.2rem; }
+  a:hover { background: var(--ink); color: var(--paper); }
+  ul { padding-left: 1.2rem; margin: 0 0 1rem; }
   li { margin-bottom: 0.35rem; }
   footer {
-    font: 0.8rem/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
-    color: #888;
+    font-size: 0.8rem;
+    color: var(--gray);
   }
-  @media (prefers-color-scheme: dark) {
-    :root { --ink: #e8e8e4; --paper: #0e0e0e; }
-    .meta, section h2 { color: #999; }
-    a:hover { background: #e8e8e4; color: #0e0e0e; }
-    footer { color: #555; }
-    hr { border-top-color: #e8e8e4; }
+  @media (max-width: 480px) {
+    .header { flex-direction: column; align-items: flex-start; gap: 1rem; }
   }
 </style>
 </head>
 <body>
 <main>
-  <h1>Aditiya Sapoy</h1>
-  <p class="meta">Catatan singkat — <a href="https://github.com/aditiya-sapoy">github.com/aditiya-sapoy</a></p>
-
-  <p>Salam. Halaman ini sengaja dibuat sederhana: satu kolom, tinta di atas kertas, tanpa ornamen. Isinya masih jadi draf — ganti dengan versi kamu yang lebih jujur.</p>
+  <header class="header">
+    <img class="avatar" src="https://avatars.githubusercontent.com/u/373322424?v=4" alt="Foto profil Aditiya Sapoy">
+    <div>
+      <h1>Aditiya Sapoy</h1>
+      <p class="meta">@aditiya-sapoy · <a href="https://github.com/aditiya-sapoy">GitHub</a></p>
+    </div>
+  </header>
 
   <hr>
 
   <section>
     <h2>Tentang</h2>
-    <p>Tulis dua atau tiga kalimat di sini: siapa kamu, apa yang kamu kerjakan sekarang. Lebih baik pendek dan spesifik daripada panjang dan generik.</p>
+    <p>Catatan singkat dalam hitam-putih. Satu kolom, tinta di atas kertas, tanpa warna lain.</p>
   </section>
 
   <section>
-    <h2>Karya</h2>
+    <h2>Repositori</h2>
     <ul>
-      <li><a href="https://github.com/aditiya-sapoy/aditiya-sapoy.github.io">Repo ini</a> — halaman yang sedang kamu baca.</li>
-      <li>Tambahkan proyek berikutnya di sini, satu baris: nama + link + satu klausa deskripsi.</li>
+      <li><a href="https://github.com/aditiya-sapoy/aditiya-sapoy.github.io">aditiya-sapoy.github.io</a> — halaman yang sedang kamu baca.</li>
     </ul>
   </section>
 
   <section>
     <h2>Hubungi</h2>
-    <p><a href="mailto:halo@example.com">Email</a> · <a href="https://github.com/aditiya-sapoy">GitHub</a></p>
+    <p><a href="https://github.com/aditiya-sapoy">github.com/aditiya-sapoy</a></p>
   </section>
 
   <hr>
 
-  <footer>Dibuat dengan HTML dan CSS vanilla. Tidak ada JavaScript, tidak ada build step. Edit <code>index.html</code>, commit, push — selesai.</footer>
+  <footer>HTML + CSS vanilla. Tanpa JavaScript, tanpa build step. Edit <code>index.html</code>, commit, push.</footer>
 </main>
 </body>
 </html>
