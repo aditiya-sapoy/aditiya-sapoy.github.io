@@ -80,7 +80,7 @@ h1 {
   width: 64px;
   height: 64px;
   margin-bottom: 0;
-  filter: grayscale(100%) contrast(1.5);
+  filter: grayscale(1) invert(1) contrast(1.5);
 }
 .box img {
   width: 48px;
