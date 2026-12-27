@@ -14,17 +14,18 @@ body {
 }
 
 main {
-  max-width: 40rem;
+  max-width: 52rem;
   margin: 0 auto;
   padding: 4rem 1.25rem 6rem;
 }
 
-header {
+.layout {
   display: grid;
-  grid-template-columns: 1fr 112px;
-  gap: 1.5rem;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
   align-items: start;
 }
+
 h1 {
   font-size: 1.75rem;
   font-weight: 650;
@@ -33,54 +34,46 @@ h1 {
   margin: 0 0 0.75rem;
 }
 .role { margin: 0 0 0.4rem; }
-.where { margin: 0; color: var(--muted); font-size: 0.9rem; }
+.where { margin: 0 0 0.75rem; color: var(--muted); font-size: 0.9rem; }
+.links { margin: 0; font-size: 0.9rem; }
 
-.pfp {
-  width: 112px;
-  height: 112px;
-  object-fit: cover;
-  filter: grayscale(100%) contrast(1.1);
-  display: block;
-}
+.right { display: flex; flex-direction: column; gap: 2rem; }
 
-section {
-  margin-top: 3rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--line);
-}
-h2 {
-  font-size: 1rem;
-  font-weight: 600;
-  margin: 0 0 0.75rem;
-}
-
-.rows {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.rows li {
-  display: flex;
-  align-items: center;
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
   gap: 0.75rem;
-  padding: 0.55rem 0;
 }
-.rows img {
-  width: 24px;
-  height: 24px;
-  object-fit: contain;
+.box {
+  border: 1px solid var(--line);
+  padding: 0.9rem;
+  display: flex;
+  flex-direction: column;
+}
+.box img {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
   filter: grayscale(100%);
-  flex: 0 0 auto;
+  display: block;
+  margin-bottom: 0.5rem;
 }
-.rows span { color: var(--muted); font-size: 0.9rem; }
+.box-title { font-weight: 600; font-size: 0.9rem; display: block; }
+.box-desc { color: var(--muted); font-size: 0.8rem; display: block; }
+
+section { padding-top: 1.25rem; border-top: 1px solid var(--line); }
+h2 { font-size: 1rem; font-weight: 600; margin: 0 0 0.75rem; }
+
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows li { display: flex; gap: 0.75rem; padding: 0.4rem 0; font-size: 0.9rem; }
+.rows span { color: var(--muted); }
 
 a { color: var(--ink); text-decoration: underline; text-decoration-color: #555; text-underline-offset: 3px; }
 a:hover { text-decoration-color: var(--ink); }
 p { margin: 0; }
 
-@media (max-width: 560px) {
+@media (max-width: 720px) {
   main { padding: 2.5rem 1.25rem 4rem; }
-  header { grid-template-columns: 1fr 80px; }
-  .pfp { width: 80px; height: 80px; }
+  .layout { grid-template-columns: 1fr; gap: 2rem; }
   h1 { font-size: 1.45rem; }
 }
